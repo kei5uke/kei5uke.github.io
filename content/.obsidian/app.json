@@ -1,4 +1,5 @@
 {
   "attachmentFolderPath": "Attachment",
-  "alwaysUpdateLinks": true
+  "alwaysUpdateLinks": true,
+  "promptDelete": false
 }
